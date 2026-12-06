@@ -71,6 +71,7 @@ section{padding:60px 0;border-bottom:var(--bw) solid var(--ink)}
 .tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .tags li{background:var(--ink);color:#fff;font-size:.85rem;font-weight:700;padding:2px 9px}
 .arch{border:3px dashed var(--ink);background:repeating-linear-gradient(45deg,#fff,#fff 10px,#FFF1C4 10px,#FFF1C4 20px);min-height:120px;display:grid;place-items:center;text-align:center;font-weight:800;padding:10px}
+.arch-img{display:block;width:100%;height:auto;border:3px solid var(--ink);background:#fff}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
 .links .btn{min-height:44px;padding:8px 16px;font-size:.9rem}
 .p1 .top{background:var(--blue)}.p2 .top{background:#C92E24}.p3 .top{background:#1C6F69}
